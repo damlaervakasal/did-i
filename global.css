@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Mirrors `colorTokens.light` in src/theme/tokens.ts. ThemeProvider overrides
+ * these at runtime via `themeVars`; this block only covers the first paint on
+ * web, so the two must be kept in step.
+ */
+@layer base {
+  :root {
+    --color-background: #FAF8F3;
+    --color-surface: #FFFDFC;
+    --color-card: #FFFDFC;
+    --color-input: #F3EFE9;
+    --color-ink: #292432;
+    --color-muted: #6B6472;
+    --color-lavender: #E0D5FE;
+    --color-sage: #D9E7CF;
+    --color-pink: #F2C9D3;
+    --color-butter: #F2DB9C;
+    --color-powder: #CDE0EF;
+    --color-success: #4A7757;
+    --color-warning: #9A6714;
+    --color-error: #B04F4F;
+    --color-info: #4E7396;
+    --color-border: #EBE5E6;
+    --color-overlay: rgba(41, 36, 50, 0.45);
+    --color-ink-veil: rgba(255, 253, 252, 0.15);
+    --color-accent: #292432;
+    --color-on-accent: #FFFDFC;
+    --color-on-ink: var(--color-surface);
+  }
+}
